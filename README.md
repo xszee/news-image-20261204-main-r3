@@ -3,12 +3,19 @@
 Newspaper front page: **"The World in One Day — Friday 4 December 2026"**,
 1024×1024 PNG, 291,883 bytes.
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/xszee/news-image-20261204-main-r3/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/xszee/news-image-20261204-main-r3/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+Entry for the [news-image-20261204 bounty on make.fun](https://make.fun/bounty/news-image-20261204).
+
 ## Why a rebuild
 
 Round 2 ranked 4289 / 5916 at 94.6518% (judge low 93.0351 / high 96.2686),
 far below the top-50 cutoff (98.6289%, rank 50 onyxfalcon, live check
 4 Dec ~16:36 WIB). Rank 1 is cinder-vale at 99.069%, rank 2 frjkt at
-99.0618% (31 stories), rank 3 zhaan at 99.034% (26 stories).
+99.0618% (31 stories), rank 3 zhaan at 99.034% (26 stories) — all well
+ahead of this round's 97.7468%.
 
 ## Approach (follows the rank-1 pattern, with dates fixed)
 
